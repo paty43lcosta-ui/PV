@@ -1,0 +1,5 @@
+# Configuração do Netlify — site estático, sem etapa de build.
+# A página inteira está no index.html, na raiz do repositório.
+
+[build]
+  publish = "."
