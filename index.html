@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joias de Autor — Curso de Pintura em Metal e Resinagem para Bijuterias | Patrícia Araujo</title>
+<meta name="description" content="Aprenda passo a passo a pintar e aplicar resina em bijuterias de metal para criar peças autorais, valorizadas e com acabamento profissional — mesmo começando do zero. Com Patrícia Araujo, 17 anos de experiência.">
+
+<!-- ============================================================
+     COMO EDITAR ESTA PÁGINA (guia rápido)
+
+     1. FOTOS REAIS: procure pelos comentários "TROCAR FOTO".
+        Cada placeholder é um bloco <div class="foto-placeholder">.
+        Para trocar, apague o bloco e coloque no lugar:
+        <img src="imagens/nome-da-foto.jpg" alt="descrição da foto" class="foto-real">
+
+     2. VÍDEO DE VENDAS (VSL): procure por "TROCAR VIDEO" no topo.
+        Cole ali o código de incorporação (embed) do YouTube/Vimeo/Panda.
+
+     3. LINK DE COMPRA (CHECKOUT): procure por "LINK-CHECKOUT".
+        Troque o href="#oferta" dos botões de compra pelo link
+        da sua plataforma (Hotmart, Kiwify, Eduzz etc.).
+
+     4. CORES DA MARCA: todas estão no bloco :root do CSS abaixo.
+     ============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+/* ==========================================================
+   PALETA DA MARCA — edite aqui para mudar as cores da página
+   ========================================================== */
+:root{
+  --preto:        #1c1613;   /* preto quente (fundo escuro) */
+  --preto-suave:  #2a221d;
+  --dourado:      #b8924f;   /* dourado principal */
+  --dourado-claro:#d8b878;
+  --nude:         #f6efe6;   /* fundo claro principal */
+  --bege:         #ece0cf;   /* bege quente */
+  --rose:         #a96f63;   /* rose queimado */
+  --rose-escuro:  #8f584e;
+  --verde:        #8a9b84;   /* verde suave */
+  --verde-fundo:  #eef1ea;
+  --texto:        #3a322b;   /* texto sobre fundo claro */
+  --texto-suave:  #6d6157;
+  --branco-quente:#fdfaf5;
+}
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+
+html{ scroll-behavior:smooth; }
+
+body{
+  font-family:'Jost', sans-serif;
+  font-weight:400;
+  color:var(--texto);
+  background:var(--nude);
+  line-height:1.7;
+  font-size:1.05rem;
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3{
+  font-family:'Cormorant Garamond', serif;
+  font-weight:600;
+  line-height:1.2;
+  color:var(--preto);
+}
+
+img{ max-width:100%; display:block; }
+
+.container{
+  width:100%;
+  max-width:1080px;
+  margin:0 auto;
+  padding:0 24px;
+}
+
+section{ padding:88px 0; }
+
+/* Etiqueta pequena acima dos títulos de seção */
+.etiqueta{
+  display:inline-block;
+  font-size:.78rem;
+  font-weight:600;
+  letter-spacing:.28em;
+  text-transform:uppercase;
+  color:var(--dourado);
+  margin-bottom:16px;
+}
+
+.titulo-secao{
+  font-size:clamp(1.9rem, 4vw, 2.7rem);
+  max-width:760px;
+  margin-bottom:20px;
+}
+
+.centro{ text-align:center; }
+.centro .titulo-secao{ margin-left:auto; margin-right:auto; }
+
+.subtexto{
+  color:var(--texto-suave);
+  max-width:680px;
+  margin:0 auto 48px;
+}
+
+/* ================= BOTÕES ================= */
+.btn{
+  display:inline-block;
+  font-family:'Jost', sans-serif;
+  font-weight:600;
+  font-size:1rem;
+  letter-spacing:.06em;
+  text-decoration:none;
+  text-align:center;
+  padding:18px 40px;
+  border-radius:999px;
+  transition:all .25s ease;
+  cursor:pointer;
+}
+.btn-dourado{
+  background:linear-gradient(135deg, var(--dourado) 0%, var(--dourado-claro) 55%, var(--dourado) 100%);
+  color:var(--preto);
+  box-shadow:0 8px 24px rgba(184,146,79,.35);
+}
+.btn-dourado:hover{
+  transform:translateY(-2px);
+  box-shadow:0 12px 30px rgba(184,146,79,.5);
+}
+.btn-contorno{
+  border:1.5px solid var(--dourado);
+  color:var(--dourado-claro);
+  background:transparent;
+}
+.btn-contorno:hover{
+  background:rgba(184,146,79,.12);
+}
+.btn-grande{
+  font-size:1.1rem;
+  padding:20px 52px;
+}
+
+/* ================= HERO ================= */
+.hero{
+  background:
+    radial-gradient(ellipse at 20% -10%, rgba(184,146,79,.18) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 110%, rgba(169,111,99,.14) 0%, transparent 55%),
+    var(--preto);
+  color:var(--bege);
+  padding:72px 0 96px;
+  text-align:center;
+}
+.hero .marca{
+  font-family:'Cormorant Garamond', serif;
+  font-size:1.35rem;
+  font-weight:600;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--dourado-claro);
+  margin-bottom:8px;
+}
+.hero .marca span{ color:var(--bege); font-weight:500; }
+.hero .assinatura-prof{
+  font-size:.85rem;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:rgba(236,224,207,.6);
+  margin-bottom:56px;
+}
+.hero h1{
+  font-size:clamp(2.2rem, 5.4vw, 3.6rem);
+  font-weight:600;
+  color:var(--branco-quente);
+  max-width:880px;
+  margin:0 auto 24px;
+}
+.hero h1 em{
+  font-style:italic;
+  color:var(--dourado-claro);
+}
+.hero .subheadline{
+  font-size:clamp(1.05rem, 2vw, 1.25rem);
+  font-weight:300;
+  color:rgba(246,239,230,.85);
+  max-width:720px;
+  margin:0 auto 40px;
+}
+
+/* Espaço do vídeo de vendas (VSL) */
+.vsl{
+  max-width:820px;
+  margin:0 auto 40px;
+  aspect-ratio:16/9;
+  border-radius:14px;
+  border:1px solid rgba(184,146,79,.45);
+  background:
+    radial-gradient(ellipse at center, rgba(184,146,79,.12) 0%, transparent 70%),
+    var(--preto-suave);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  box-shadow:0 24px 60px rgba(0,0,0,.45);
+  overflow:hidden;
+}
+.vsl .play{
+  width:78px; height:78px;
+  border-radius:50%;
+  border:1.5px solid var(--dourado);
+  display:flex; align-items:center; justify-content:center;
+  background:rgba(184,146,79,.12);
+}
+.vsl .play::after{
+  content:"";
+  display:block;
+  margin-left:6px;
+  border-style:solid;
+  border-width:13px 0 13px 22px;
+  border-color:transparent transparent transparent var(--dourado-claro);
+}
+.vsl p{
+  font-size:.85rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:rgba(236,224,207,.65);
+}
+.vsl iframe{ width:100%; height:100%; border:0; }
+
+.hero .botoes{
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px;
+  justify-content:center;
+}
+.hero .aviso-hero{
+  margin-top:24px;
+  font-size:.85rem;
+  color:rgba(236,224,207,.55);
+}
+
+/* ================= BENEFÍCIOS ================= */
+.beneficios{ background:var(--nude); }
+.grade-beneficios{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+  gap:24px;
+  margin-top:48px;
+}
+.card-beneficio{
+  background:var(--branco-quente);
+  border:1px solid rgba(184,146,79,.25);
+  border-radius:14px;
+  padding:32px 28px;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.card-beneficio:hover{
+  transform:translateY(-4px);
+  box-shadow:0 16px 36px rgba(58,50,43,.1);
+}
+.card-beneficio .icone{
+  width:48px; height:48px;
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.3rem;
+  margin-bottom:18px;
+  background:linear-gradient(135deg, rgba(184,146,79,.18), rgba(169,111,99,.14));
+  border:1px solid rgba(184,146,79,.35);
+}
+.card-beneficio h3{
+  font-size:1.35rem;
+  margin-bottom:10px;
+}
+.card-beneficio p{
+  color:var(--texto-suave);
+  font-size:.98rem;
+}
+
+/* ================= HISTÓRIA ================= */
+.historia{
+  background:var(--preto);
+  color:var(--bege);
+}
+.historia .etiqueta{ color:var(--dourado-claro); }
+.historia .grade-historia{
+  display:grid;
+  grid-template-columns:minmax(280px, 420px) 1fr;
+  gap:56px;
+  align-items:center;
+}
+.historia h2{
+  color:var(--branco-quente);
+  font-size:clamp(1.8rem, 3.6vw, 2.4rem);
+  margin-bottom:24px;
+}
+.historia p{
+  color:rgba(246,239,230,.85);
+  font-weight:300;
+  margin-bottom:18px;
+}
+.historia .assinatura{
+  font-family:'Cormorant Garamond', serif;
+  font-style:italic;
+  font-size:1.5rem;
+  color:var(--dourado-claro);
+  margin-top:28px;
+}
+.historia .cargo{
+  font-size:.85rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:rgba(236,224,207,.55);
+}
+
+/* ================= MÓDULOS ================= */
+.modulos{ background:var(--bege); }
+.grade-modulos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+  gap:24px;
+  margin-top:48px;
+}
+.card-modulo{
+  background:var(--branco-quente);
+  border-radius:14px;
+  padding:36px 30px;
+  border-top:3px solid var(--dourado);
+  box-shadow:0 6px 20px rgba(58,50,43,.06);
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.card-modulo:hover{
+  transform:translateY(-4px);
+  box-shadow:0 18px 40px rgba(58,50,43,.12);
+}
+.card-modulo .numero{
+  font-family:'Cormorant Garamond', serif;
+  font-size:.82rem;
+  font-weight:600;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:var(--rose);
+  margin-bottom:12px;
+}
+.card-modulo h3{
+  font-size:1.45rem;
+  margin-bottom:12px;
+}
+.card-modulo p{
+  color:var(--texto-suave);
+  font-size:.98rem;
+}
+
+/* ================= PROVAS / BASTIDORES ================= */
+.bastidores{ background:var(--nude); }
+.grade-fotos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+  gap:20px;
+  margin-top:48px;
+}
+
+/* Placeholder elegante — trocar depois por <img class="foto-real"> */
+.foto-placeholder{
+  aspect-ratio:4/5;
+  border-radius:14px;
+  border:1px dashed rgba(184,146,79,.55);
+  background:
+    linear-gradient(160deg, rgba(184,146,79,.10) 0%, rgba(169,111,99,.08) 50%, rgba(138,155,132,.10) 100%),
+    var(--branco-quente);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  text-align:center;
+  padding:24px;
+}
+.foto-placeholder.horizontal{ aspect-ratio:16/10; }
+.foto-placeholder .simbolo{
+  width:52px; height:52px;
+  border-radius:50%;
+  border:1px solid var(--dourado);
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.4rem;
+  color:var(--dourado);
+}
+.foto-placeholder .legenda{
+  font-family:'Cormorant Garamond', serif;
+  font-size:1.25rem;
+  font-weight:600;
+  color:var(--texto);
+}
+.foto-placeholder .instrucao{
+  font-size:.8rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--texto-suave);
+}
+.foto-real{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:14px;
+}
+.aviso-depoimentos{
+  margin-top:48px;
+  text-align:center;
+  background:var(--branco-quente);
+  border:1px solid rgba(184,146,79,.3);
+  border-radius:14px;
+  padding:36px 28px;
+}
+.aviso-depoimentos h3{
+  font-size:1.5rem;
+  margin-bottom:8px;
+}
+.aviso-depoimentos p{ color:var(--texto-suave); }
+
+/* ================= OFERTA ================= */
+.oferta{
+  background:
+    radial-gradient(ellipse at 50% -20%, rgba(184,146,79,.22) 0%, transparent 60%),
+    var(--preto);
+  color:var(--bege);
+  text-align:center;
+}
+.oferta .titulo-secao{ color:var(--branco-quente); margin-left:auto; margin-right:auto; }
+.caixa-oferta{
+  max-width:640px;
+  margin:48px auto 0;
+  background:var(--branco-quente);
+  color:var(--texto);
+  border-radius:18px;
+  padding:48px 40px;
+  box-shadow:0 30px 80px rgba(0,0,0,.5);
+  border:1px solid rgba(184,146,79,.4);
+}
+.caixa-oferta .nome-curso{
+  font-family:'Cormorant Garamond', serif;
+  font-size:1.6rem;
+  font-weight:600;
+  margin-bottom:24px;
+  color:var(--preto);
+}
+.lista-entregaveis{
+  list-style:none;
+  text-align:left;
+  margin:0 auto 32px;
+  max-width:440px;
+}
+.lista-entregaveis li{
+  padding:10px 0 10px 36px;
+  position:relative;
+  border-bottom:1px solid rgba(184,146,79,.18);
+  font-size:.98rem;
+}
+.lista-entregaveis li:last-child{ border-bottom:none; }
+.lista-entregaveis li::before{
+  content:"✦";
+  position:absolute;
+  left:6px;
+  color:var(--dourado);
+}
+.preco-bloco{ margin-bottom:32px; }
+.preco-bloco .rotulo-preco{
+  font-size:.82rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--texto-suave);
+}
+.preco-bloco .preco{
+  font-family:'Cormorant Garamond', serif;
+  font-size:3.4rem;
+  font-weight:700;
+  color:var(--preto);
+  line-height:1.1;
+}
+.preco-bloco .preco span{ color:var(--dourado); }
+.preco-bloco .condicao{
+  color:var(--texto-suave);
+  font-size:.95rem;
+}
+.oferta .seguranca{
+  margin-top:20px;
+  font-size:.85rem;
+  color:var(--texto-suave);
+}
+
+/* ================= GARANTIA ================= */
+.garantia{ background:var(--verde-fundo); }
+.caixa-garantia{
+  max-width:760px;
+  margin:0 auto;
+  text-align:center;
+  background:var(--branco-quente);
+  border:1px solid rgba(138,155,132,.5);
+  border-radius:18px;
+  padding:56px 40px;
+}
+.caixa-garantia .selo{
+  width:84px; height:84px;
+  margin:0 auto 24px;
+  border-radius:50%;
+  border:1.5px solid var(--verde);
+  display:flex; align-items:center; justify-content:center;
+  font-size:2rem;
+  color:var(--verde);
+  background:rgba(138,155,132,.1);
+}
+.caixa-garantia h2{
+  font-size:clamp(1.7rem, 3.4vw, 2.2rem);
+  margin-bottom:16px;
+}
+.caixa-garantia p{
+  color:var(--texto-suave);
+  max-width:560px;
+  margin:0 auto;
+}
+
+/* ================= FAQ ================= */
+.faq{ background:var(--nude); }
+.lista-faq{
+  max-width:760px;
+  margin:48px auto 0;
+}
+.lista-faq details{
+  background:var(--branco-quente);
+  border:1px solid rgba(184,146,79,.25);
+  border-radius:12px;
+  margin-bottom:14px;
+  overflow:hidden;
+}
+.lista-faq summary{
+  cursor:pointer;
+  list-style:none;
+  padding:22px 56px 22px 26px;
+  font-family:'Cormorant Garamond', serif;
+  font-size:1.3rem;
+  font-weight:600;
+  color:var(--preto);
+  position:relative;
+}
+.lista-faq summary::-webkit-details-marker{ display:none; }
+.lista-faq summary::after{
+  content:"+";
+  position:absolute;
+  right:24px;
+  top:50%;
+  transform:translateY(-50%);
+  font-family:'Jost', sans-serif;
+  font-size:1.5rem;
+  font-weight:300;
+  color:var(--dourado);
+  transition:transform .25s ease;
+}
+.lista-faq details[open] summary::after{
+  transform:translateY(-50%) rotate(45deg);
+}
+.lista-faq details p{
+  padding:0 26px 24px;
+  color:var(--texto-suave);
+  font-size:.98rem;
+}
+
+/* ================= CHAMADA FINAL ================= */
+.chamada-final{
+  background:var(--bege);
+  text-align:center;
+}
+
+/* ================= RODAPÉ ================= */
+.rodape{
+  background:var(--preto);
+  color:rgba(236,224,207,.7);
+  text-align:center;
+  padding:56px 0 40px;
+  font-size:.9rem;
+}
+.rodape .marca-rodape{
+  font-family:'Cormorant Garamond', serif;
+  font-size:1.5rem;
+  font-weight:600;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--dourado-claro);
+  margin-bottom:12px;
+}
+.rodape .descricao-marca{
+  max-width:520px;
+  margin:0 auto 28px;
+  font-weight:300;
+}
+.rodape .linha{
+  width:64px;
+  height:1px;
+  background:var(--dourado);
+  margin:0 auto 28px;
+  opacity:.6;
+}
+.rodape .legal{
+  font-size:.78rem;
+  color:rgba(236,224,207,.45);
+  max-width:640px;
+  margin:0 auto;
+  line-height:1.8;
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 820px){
+  section{ padding:64px 0; }
+  .hero{ padding:56px 0 72px; }
+  .historia .grade-historia{
+    grid-template-columns:1fr;
+    gap:40px;
+  }
+  .hero .botoes .btn{ width:100%; max-width:420px; }
+  .caixa-oferta{ padding:40px 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     1. HERO / PRIMEIRA DOBRA
+     ============================================================ -->
+<header class="hero">
+  <div class="container">
+    <p class="marca">Joias de Autor</p>
+    <p class="assinatura-prof">com Patrícia Araujo · 17 anos de bijuterias artesanais</p>
+
+    <h1>Transforme metal e resina em bijuterias autorais que carregam a <em>sua assinatura</em>.</h1>
+
+    <p class="subheadline">Aprenda, passo a passo, a pintar e aplicar resina em peças de metal para criar acessórios únicos, valorizados e com acabamento profissional — mesmo começando do zero.</p>
+
+    <!-- TROCAR VIDEO: substitua o conteúdo desta div pelo código de
+         incorporação (embed/iframe) do seu vídeo de vendas.
+         Exemplo YouTube:
+         <iframe src="https://www.youtube.com/embed/SEU_VIDEO" title="Vídeo de apresentação" allowfullscreen></iframe>
+    -->
+    <div class="vsl" id="video">
+      <div class="play" aria-hidden="true"></div>
+      <p>Vídeo de apresentação — em breve</p>
+    </div>
+
+    <div class="botoes">
+      <!-- LINK-CHECKOUT: quando tiver o link de pagamento, troque href="#oferta" -->
+      <a href="#oferta" class="btn btn-dourado">Quero aprender a transformar bijuterias</a>
+      <a href="#video" class="btn btn-contorno">Assistir vídeo de apresentação</a>
+    </div>
+
+    <p class="aviso-hero">Aulas gravadas · Assista no seu ritmo · Comece com materiais acessíveis</p>
+  </div>
+</header>
+
+<!-- ============================================================
+     2. BENEFÍCIOS PRINCIPAIS
+     ============================================================ -->
+<section class="beneficios">
+  <div class="container centro">
+    <span class="etiqueta">O que muda para você</span>
+    <h2 class="titulo-secao">Da peça igual à de todo mundo para a peça que só você faz</h2>
+    <p class="subtexto">Este curso foi feito para mulheres criativas que compram ou revendem bijuterias prontas e querem, finalmente, colocar a própria identidade no que vendem.</p>
+
+    <div class="grade-beneficios">
+      <div class="card-beneficio">
+        <div class="icone">✦</div>
+        <h3>Peças que ninguém mais tem</h3>
+        <p>Pare de vender peças iguais às de todo mundo. Quando você pinta e resina com as próprias mãos, cada peça vira exclusiva.</p>
+      </div>
+      <div class="card-beneficio">
+        <div class="icone">🖌</div>
+        <h3>Técnica com acabamento bonito</h3>
+        <p>Aprenda a preparar, pintar e resinar o metal do jeito certo, com acabamento limpo, brilhante e durável.</p>
+      </div>
+      <div class="card-beneficio">
+        <div class="icone">◈</div>
+        <h3>Coleções com identidade própria</h3>
+        <p>Crie coleções com cara de marca: cores, estilo e assinatura que fazem a cliente reconhecer o seu trabalho.</p>
+      </div>
+      <div class="card-beneficio">
+        <div class="icone">✧</div>
+        <h3>Mais valor percebido</h3>
+        <p>Fotografe, precifique e apresente suas peças de um jeito que valoriza o seu trabalho artesanal.</p>
+      </div>
+      <div class="card-beneficio">
+        <div class="icone">❀</div>
+        <h3>Comece com pouco</h3>
+        <p>Você não precisa de ateliê nem de equipamento caro. As técnicas usam materiais acessíveis, fáceis de encontrar.</p>
+      </div>
+      <div class="card-beneficio">
+        <div class="icone">☾</div>
+        <h3>No seu ritmo</h3>
+        <p>Aulas gravadas, organizadas passo a passo. Assista quando puder, pause, repita e pratique no seu tempo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     3. MINHA HISTÓRIA
+     ============================================================ -->
+<section class="historia">
+  <div class="container">
+    <div class="grade-historia">
+
+      <!-- TROCAR FOTO: retrato da Patrícia no ateliê.
+           Substitua o bloco abaixo por:
+           <img src="imagens/patricia-retrato.jpg" alt="Patrícia Araujo em seu ateliê" class="foto-real"> -->
+      <div class="foto-placeholder">
+        <div class="simbolo">✦</div>
+        <p class="legenda">Patrícia no ateliê</p>
+        <p class="instrucao">Substituir por foto real da Patrícia</p>
+      </div>
+
+      <div>
+        <span class="etiqueta">Quem ensina</span>
+        <h2>“Comecei vendendo bijuteria comum. Depois descobri como transformar peças simples em acessórios com identidade.”</h2>
+        <p>Há 17 anos trabalho com bijuterias. No começo, eu também vendia peças prontas, iguais às de várias outras vendedoras. A diferença muitas vezes era só o preço.</p>
+        <p>Com o tempo, aprendi que o valor não estava apenas no metal, mas na transformação: pintura, acabamento, resina, combinação de cores e identidade da peça.</p>
+        <p>Hoje eu ensino esse processo para mulheres que querem criar peças autorais e vender com mais confiança.</p>
+        <p class="assinatura">Patrícia Araujo</p>
+        <p class="cargo">17 anos de experiência com bijuterias artesanais</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     4. O QUE VOCÊ VAI APRENDER (MÓDULOS)
+     ============================================================ -->
+<section class="modulos">
+  <div class="container centro">
+    <span class="etiqueta">Conteúdo do curso</span>
+    <h2 class="titulo-secao">O que você vai aprender, módulo por módulo</h2>
+    <p class="subtexto">Um caminho completo: da escolha dos materiais à sua primeira venda, sem etapas soltas e sem enrolação.</p>
+
+    <div class="grade-modulos">
+      <div class="card-modulo">
+        <p class="numero">Módulo 1</p>
+        <h3>Fundamentos e Materiais</h3>
+        <p>Metais, tintas, resinas, ferramentas essenciais e onde começar com pouco.</p>
+      </div>
+      <div class="card-modulo">
+        <p class="numero">Módulo 2</p>
+        <h3>Pintura Artística sobre Metal</h3>
+        <p>Preparação da peça, camadas de tinta, combinação de cores e acabamento.</p>
+      </div>
+      <div class="card-modulo">
+        <p class="numero">Módulo 3</p>
+        <h3>Resina Cristalina Passo a Passo</h3>
+        <p>Mistura, aplicação, tempo de cura, brilho, bolhas e acabamento final.</p>
+      </div>
+      <div class="card-modulo">
+        <p class="numero">Módulo 4</p>
+        <h3>Coleções com Assinatura</h3>
+        <p>Como criar peças com identidade, estilo próprio e aparência mais profissional.</p>
+      </div>
+      <div class="card-modulo">
+        <p class="numero">Módulo 5</p>
+        <h3>Fotografia e Precificação</h3>
+        <p>Como fotografar, apresentar e precificar suas peças com mais valor percebido.</p>
+      </div>
+      <div class="card-modulo">
+        <p class="numero">Módulo 6</p>
+        <h3>Primeiras Vendas</h3>
+        <p>Como mostrar suas peças no WhatsApp, Instagram, feira ou bazar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. PROVAS E BASTIDORES
+     ============================================================ -->
+<section class="bastidores">
+  <div class="container centro">
+    <span class="etiqueta">Bastidores reais</span>
+    <h2 class="titulo-secao">O trabalho de verdade, direto da bancada</h2>
+    <p class="subtexto">Nada de banco de imagens: aqui você vê o processo real de pintura e resinagem, das mãos da Patrícia.</p>
+
+    <div class="grade-fotos">
+
+      <!-- TROCAR FOTO: antes e depois da mesma peça.
+           <img src="imagens/antes-depois.jpg" alt="Antes e depois de uma peça pintada e resinada" class="foto-real"> -->
+      <div class="foto-placeholder">
+        <div class="simbolo">⇄</div>
+        <p class="legenda">Antes e depois da mesma peça</p>
+        <p class="instrucao">Substituir por foto real da Patrícia</p>
+      </div>
+
+      <!-- TROCAR FOTO: peças na bancada.
+           <img src="imagens/bancada.jpg" alt="Peças em produção na bancada do ateliê" class="foto-real"> -->
+      <div class="foto-placeholder">
+        <div class="simbolo">✦</div>
+        <p class="legenda">Peças na bancada</p>
+        <p class="instrucao">Substituir por foto real da Patrícia</p>
+      </div>
+
+      <!-- TROCAR FOTO: peças resinadas prontas.
+           <img src="imagens/pecas-prontas.jpg" alt="Bijuterias resinadas prontas" class="foto-real"> -->
+      <div class="foto-placeholder">
+        <div class="simbolo">◈</div>
+        <p class="legenda">Peças resinadas prontas</p>
+        <p class="instrucao">Substituir por foto real da Patrícia</p>
+      </div>
+
+      <!-- TROCAR FOTO: Patrícia pintando.
+           <img src="imagens/patricia-pintando.jpg" alt="Patrícia pintando uma peça de metal" class="foto-real"> -->
+      <div class="foto-placeholder">
+        <div class="simbolo">🖌</div>
+        <p class="legenda">Patrícia pintando</p>
+        <p class="instrucao">Substituir por foto real da Patrícia</p>
+      </div>
+
+      <!-- TROCAR FOTO: Patrícia aplicando resina.
+           <img src="imagens/patricia-resinando.jpg" alt="Patrícia aplicando resina em uma peça" class="foto-real"> -->
+      <div class="foto-placeholder">
+        <div class="simbolo">✧</div>
+        <p class="legenda">Patrícia aplicando resina</p>
+        <p class="instrucao">Substituir por foto real da Patrícia</p>
+      </div>
+
+      <!-- TROCAR FOTO: barraca/feira.
+           <img src="imagens/feira.jpg" alt="Barraca de bijuterias em feira" class="foto-real"> -->
+      <div class="foto-placeholder">
+        <div class="simbolo">❀</div>
+        <p class="legenda">Na feira, com as peças expostas</p>
+        <p class="instrucao">Substituir por foto real da Patrícia</p>
+      </div>
+
+      <!-- TROCAR FOTO: clientes usando as peças.
+           <img src="imagens/clientes.jpg" alt="Clientes usando as peças" class="foto-real"> -->
+      <div class="foto-placeholder">
+        <div class="simbolo">☾</div>
+        <p class="legenda">Clientes usando as peças</p>
+        <p class="instrucao">Substituir por foto real da Patrícia</p>
+      </div>
+
+    </div>
+
+    <div class="aviso-depoimentos">
+      <h3>Depoimentos reais chegando em breve.</h3>
+      <p>Aqui você vai encontrar apenas relatos verdadeiros de alunas — nada inventado, nada exagerado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. OFERTA
+     ============================================================ -->
+<section class="oferta" id="oferta">
+  <div class="container">
+    <span class="etiqueta">Sua vaga</span>
+    <h2 class="titulo-secao centro">Comece hoje. Sua primeira coleção pode nascer das suas próprias mãos.</h2>
+
+    <div class="caixa-oferta">
+      <p class="nome-curso">Curso de Pintura em Metal e Resinagem para Bijuterias</p>
+
+      <ul class="lista-entregaveis">
+        <li>Curso online gravado</li>
+        <li>Acesso aos módulos passo a passo</li>
+        <li>Lista de materiais</li>
+        <li>Checklist em PDF</li>
+        <li>Guia de fornecedores</li>
+        <li>Planilha de precificação</li>
+        <li>Modelos de legenda para vender no Instagram</li>
+        <li>Atualizações gratuitas</li>
+      </ul>
+
+      <div class="preco-bloco">
+        <p class="rotulo-preco">Investimento</p>
+        <p class="preco"><span>R$</span> 197</p>
+        <p class="condicao">Pagamento único · Sem mensalidades</p>
+      </div>
+
+      <!-- LINK-CHECKOUT: troque href="#" pelo link da plataforma de pagamento -->
+      <a href="#" class="btn btn-dourado btn-grande">Quero garantir minha vaga agora</a>
+    </div>
+
+    <p class="seguranca">Compra segura · Acesso enviado por e-mail · 7 dias de garantia</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. GARANTIA
+     ============================================================ -->
+<section class="garantia">
+  <div class="container">
+    <div class="caixa-garantia">
+      <div class="selo" aria-hidden="true">✓</div>
+      <h2>7 dias de garantia incondicional.</h2>
+      <p>Faça o curso, assista às aulas e teste o método. Se sentir que não é para você, basta pedir reembolso dentro do prazo de garantia. Simples assim, sem perguntas difíceis e sem burocracia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     8. FAQ
+     ============================================================ -->
+<section class="faq">
+  <div class="container centro">
+    <span class="etiqueta">Dúvidas frequentes</span>
+    <h2 class="titulo-secao">Perguntas que toda aluna faz antes de começar</h2>
+
+    <div class="lista-faq">
+      <details>
+        <summary>Preciso ter experiência com artesanato ou joalheria?</summary>
+        <p>Não. O curso foi pensado para quem está começando do zero. Você aprende desde a escolha dos materiais até o acabamento final, com cada etapa mostrada na prática, passo a passo.</p>
+      </details>
+      <details>
+        <summary>Quanto preciso investir em materiais?</summary>
+        <p>É possível começar com um kit básico e acessível: algumas peças de metal, tintas, pincéis e uma quantidade pequena de resina. No Módulo 1 você recebe a lista completa de materiais e o guia de fornecedores, com opções para começar gastando pouco e crescer aos poucos.</p>
+      </details>
+      <details>
+        <summary>Por quanto tempo tenho acesso ao curso?</summary>
+        <p>O acesso é prolongado e inclui as atualizações gratuitas do conteúdo. Você não precisa correr: pode assistir, praticar e revisar as aulas no seu ritmo.</p>
+      </details>
+      <details>
+        <summary>Consigo mesmo vender minhas peças?</summary>
+        <p>O curso te ensina a técnica e também o caminho para apresentar e oferecer suas peças no WhatsApp, Instagram, feiras e bazares. Os resultados de venda dependem da sua prática e dedicação — por isso não prometemos ganhos garantidos, e sim um método honesto para você criar peças com mais valor percebido.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo por dia preciso dedicar?</summary>
+        <p>As aulas são gravadas e organizadas em módulos curtos. Com 30 a 60 minutos por dia, algumas vezes por semana, você já consegue avançar e praticar. O ritmo é totalmente seu.</p>
+      </details>
+      <details>
+        <summary>E se eu não gostar?</summary>
+        <p>Você tem 7 dias de garantia incondicional. Se dentro desse prazo sentir que o curso não é para você, basta pedir o reembolso e devolvemos o valor integral.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAMADA FINAL
+     ============================================================ -->
+<section class="chamada-final">
+  <div class="container centro">
+    <span class="etiqueta">Última dobra</span>
+    <h2 class="titulo-secao">Suas mãos já sabem criar. Falta só o método.</h2>
+    <p class="subtexto">Entre para o curso hoje e comece a transformar bijuterias comuns em peças autorais, com a orientação de quem vive disso há 17 anos.</p>
+    <!-- LINK-CHECKOUT: troque href="#oferta" pelo link da plataforma de pagamento -->
+    <a href="#oferta" class="btn btn-dourado btn-grande">Quero garantir minha vaga agora</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     9. RODAPÉ
+     ============================================================ -->
+<footer class="rodape">
+  <div class="container">
+    <p class="marca-rodape">Joias de Autor</p>
+    <p class="descricao-marca">Curso online para mulheres criativas que querem transformar bijuterias comuns em peças autorais.</p>
+    <div class="linha"></div>
+    <p class="legal">
+      © 2026 Joias de Autor · Patrícia Araujo — Todos os direitos reservados.<br>
+      Este curso ensina técnicas artesanais de pintura em metal e resinagem. Os resultados de venda variam de pessoa para pessoa e dependem de prática e dedicação individual. Não prometemos ganhos financeiros garantidos.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
